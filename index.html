@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticky Note Todo List</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 Sticky Note Todo List</h1>
+            <button id="addNoteBtn" class="add-btn">+ Add New Note</button>
+        </header>
+        
+        <div class="notes-container" id="notesContainer">
+            <!-- Sticky notes will be dynamically added here -->
+        </div>
+    </div>
+
+    <!-- Modal for adding/editing notes -->
+    <div id="noteModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Add New Todo</h2>
+            <form id="noteForm">
+                <div class="form-group">
+                    <label for="noteTitle">Title:</label>
+                    <input type="text" id="noteTitle" placeholder="Enter todo title..." required>
+                </div>
+                <div class="form-group">
+                    <label for="noteContent">Description:</label>
+                    <textarea id="noteContent" placeholder="Enter todo description..." rows="4"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="notePriority">Priority:</label>
+                    <select id="notePriority">
+                        <option value="low">Low</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="noteColor">Color:</label>
+                    <select id="noteColor">
+                        <option value="yellow" selected>Yellow</option>
+                        <option value="pink">Pink</option>
+                        <option value="blue">Blue</option>
+                        <option value="green">Green</option>
+                        <option value="purple">Purple</option>
+                        <option value="orange">Orange</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button type="button" id="cancelBtn" class="btn btn-secondary">Cancel</button>
+                    <button type="submit" id="saveBtn" class="btn btn-primary">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
